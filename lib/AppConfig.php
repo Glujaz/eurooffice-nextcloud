@@ -1423,7 +1423,7 @@ class AppConfig {
             ],
             "pdf" => [
                 "def" => false,
-                "defViewer" => true,
+                "defViewer" => false,
             ],
             "pptx" => [
                 "def" => true,
